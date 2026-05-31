@@ -1,0 +1,37 @@
+{
+  "name": "next-safe-route",
+  "version": "0.1.0",
+  "description": "Type-safe Next.js App Router Route Handlers with Zod input/output validation — like next-safe-action but for API routes",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "peerDependencies": {
+    "next": ">=14",
+    "zod": ">=3"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "tsup": "^8.0.0",
+    "vitest": "^1.0.0",
+    "next": "^14.0.0"
+  },
+  "keywords": ["next.js", "app-router", "route-handler", "zod", "type-safe", "api"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/daheehwang/next-safe-route"
+  }
+}
